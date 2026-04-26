@@ -1,0 +1,13 @@
+.hero {
+  width: 100%;
+  height: 700px;
+  background-image: url(assets/personal-2.jpg);
+  background-size: cover;
+  background-position: right;
+  background-repeat: no-repeat;
+}
+
+/* .hero-img {
+  width: 100%;
+  height: 100%;
+}  */

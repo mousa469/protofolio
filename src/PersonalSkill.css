@@ -1,0 +1,15 @@
+.skill-text {
+  background-color: #96918e;
+  height: 60px;
+}
+
+.skill-container {
+  width: 80%;
+  margin: 0 auto;
+}
+
+.precent {
+  height: 100%;
+
+  background-color: #e5dfe3;
+}
